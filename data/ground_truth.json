@@ -1,0 +1,452 @@
+[
+  {
+    "anomaly_id": "ANOM-BENCH-001",
+    "description": "Supplier stockout in Seattle (Furnishings)",
+    "injected_dimension": {
+      "State": "Washington",
+      "City": "Seattle",
+      "Category": "Furniture",
+      "SubCategory": "Furnishings"
+    },
+    "period": "2017-04",
+    "original_sales": 302.18,
+    "injected_sales": 3.02,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-002",
+    "description": "Promotional surge in Phoenix (Chairs)",
+    "injected_dimension": {
+      "State": "Arizona",
+      "City": "Phoenix",
+      "Category": "Furniture",
+      "SubCategory": "Chairs"
+    },
+    "period": "2017-07",
+    "original_sales": 473.54,
+    "injected_sales": 2130.95,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-003",
+    "description": "Localized shift in Los Angeles (Furnishings)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "Los Angeles",
+      "Category": "Furniture",
+      "SubCategory": "Furnishings"
+    },
+    "period": "2016-11",
+    "original_sales": 1311.34,
+    "injected_sales": 3934.02,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-004",
+    "description": "Supplier stockout in New York City (Binders)",
+    "injected_dimension": {
+      "State": "New York",
+      "City": "New York City",
+      "Category": "Office Supplies",
+      "SubCategory": "Binders"
+    },
+    "period": "2016-01",
+    "original_sales": 118.99,
+    "injected_sales": 1.19,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-005",
+    "description": "Promotional surge in New York City (Furnishings)",
+    "injected_dimension": {
+      "State": "New York",
+      "City": "New York City",
+      "Category": "Furniture",
+      "SubCategory": "Furnishings"
+    },
+    "period": "2016-12",
+    "original_sales": 1370.62,
+    "injected_sales": 6167.79,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-006",
+    "description": "Localized shift in Houston (Phones)",
+    "injected_dimension": {
+      "State": "Texas",
+      "City": "Houston",
+      "Category": "Technology",
+      "SubCategory": "Phones"
+    },
+    "period": "2015-12",
+    "original_sales": 491.13,
+    "injected_sales": 1473.38,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-007",
+    "description": "Supplier stockout in San Francisco (Phones)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "San Francisco",
+      "Category": "Technology",
+      "SubCategory": "Phones"
+    },
+    "period": "2017-10",
+    "original_sales": 244.32,
+    "injected_sales": 2.44,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-008",
+    "description": "Promotional surge in San Diego (Accessories)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "San Diego",
+      "Category": "Technology",
+      "SubCategory": "Accessories"
+    },
+    "period": "2016-12",
+    "original_sales": 866.32,
+    "injected_sales": 3898.44,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-009",
+    "description": "Localized shift in Wilmington (Binders)",
+    "injected_dimension": {
+      "State": "Delaware",
+      "City": "Wilmington",
+      "Category": "Office Supplies",
+      "SubCategory": "Binders"
+    },
+    "period": "2017-07",
+    "original_sales": 887.51,
+    "injected_sales": 2662.53,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-010",
+    "description": "Supplier stockout in Little Rock (Binders)",
+    "injected_dimension": {
+      "State": "Arkansas",
+      "City": "Little Rock",
+      "Category": "Office Supplies",
+      "SubCategory": "Binders"
+    },
+    "period": "2016-06",
+    "original_sales": 75.81,
+    "injected_sales": 0.76,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-011",
+    "description": "Promotional surge in Philadelphia (Storage)",
+    "injected_dimension": {
+      "State": "Pennsylvania",
+      "City": "Philadelphia",
+      "Category": "Office Supplies",
+      "SubCategory": "Storage"
+    },
+    "period": "2017-04",
+    "original_sales": 392.42,
+    "injected_sales": 1765.91,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-012",
+    "description": "Localized shift in Philadelphia (Phones)",
+    "injected_dimension": {
+      "State": "Pennsylvania",
+      "City": "Philadelphia",
+      "Category": "Technology",
+      "SubCategory": "Phones"
+    },
+    "period": "2015-04",
+    "original_sales": 56.84,
+    "injected_sales": 170.51,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-013",
+    "description": "Supplier stockout in Rochester (Accessories)",
+    "injected_dimension": {
+      "State": "Minnesota",
+      "City": "Rochester",
+      "Category": "Technology",
+      "SubCategory": "Accessories"
+    },
+    "period": "2017-12",
+    "original_sales": 542.75,
+    "injected_sales": 5.43,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-014",
+    "description": "Promotional surge in New York City (Paper)",
+    "injected_dimension": {
+      "State": "New York",
+      "City": "New York City",
+      "Category": "Office Supplies",
+      "SubCategory": "Paper"
+    },
+    "period": "2017-03",
+    "original_sales": 349.02,
+    "injected_sales": 1570.59,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-015",
+    "description": "Localized shift in Seattle (Tables)",
+    "injected_dimension": {
+      "State": "Washington",
+      "City": "Seattle",
+      "Category": "Furniture",
+      "SubCategory": "Tables"
+    },
+    "period": "2015-12",
+    "original_sales": 3531.77,
+    "injected_sales": 10595.31,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-016",
+    "description": "Supplier stockout in Dallas (Binders)",
+    "injected_dimension": {
+      "State": "Texas",
+      "City": "Dallas",
+      "Category": "Office Supplies",
+      "SubCategory": "Binders"
+    },
+    "period": "2017-12",
+    "original_sales": 83.73,
+    "injected_sales": 0.84,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-017",
+    "description": "Promotional surge in Houston (Paper)",
+    "injected_dimension": {
+      "State": "Texas",
+      "City": "Houston",
+      "Category": "Office Supplies",
+      "SubCategory": "Paper"
+    },
+    "period": "2017-07",
+    "original_sales": 437.86,
+    "injected_sales": 1970.35,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-018",
+    "description": "Localized shift in Columbus (Accessories)",
+    "injected_dimension": {
+      "State": "Ohio",
+      "City": "Columbus",
+      "Category": "Technology",
+      "SubCategory": "Accessories"
+    },
+    "period": "2015-10",
+    "original_sales": 359.98,
+    "injected_sales": 1079.95,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-019",
+    "description": "Supplier stockout in San Francisco (Storage)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "San Francisco",
+      "Category": "Office Supplies",
+      "SubCategory": "Storage"
+    },
+    "period": "2017-07",
+    "original_sales": 71.54,
+    "injected_sales": 0.72,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-020",
+    "description": "Promotional surge in New York City (Furnishings)",
+    "injected_dimension": {
+      "State": "New York",
+      "City": "New York City",
+      "Category": "Furniture",
+      "SubCategory": "Furnishings"
+    },
+    "period": "2015-08",
+    "original_sales": 78.13,
+    "injected_sales": 351.58,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-021",
+    "description": "Localized shift in Los Angeles (Binders)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "Los Angeles",
+      "Category": "Office Supplies",
+      "SubCategory": "Binders"
+    },
+    "period": "2015-11",
+    "original_sales": 120.38,
+    "injected_sales": 361.15,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-022",
+    "description": "Supplier stockout in New York City (Art)",
+    "injected_dimension": {
+      "State": "New York",
+      "City": "New York City",
+      "Category": "Office Supplies",
+      "SubCategory": "Art"
+    },
+    "period": "2017-09",
+    "original_sales": 69.09,
+    "injected_sales": 0.69,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-023",
+    "description": "Promotional surge in Los Angeles (Paper)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "Los Angeles",
+      "Category": "Office Supplies",
+      "SubCategory": "Paper"
+    },
+    "period": "2015-11",
+    "original_sales": 745.34,
+    "injected_sales": 3354.03,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-024",
+    "description": "Localized shift in Houston (Paper)",
+    "injected_dimension": {
+      "State": "Texas",
+      "City": "Houston",
+      "Category": "Office Supplies",
+      "SubCategory": "Paper"
+    },
+    "period": "2017-05",
+    "original_sales": 124.82,
+    "injected_sales": 374.45,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-025",
+    "description": "Supplier stockout in San Francisco (Storage)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "San Francisco",
+      "Category": "Office Supplies",
+      "SubCategory": "Storage"
+    },
+    "period": "2017-08",
+    "original_sales": 638.49,
+    "injected_sales": 6.38,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-026",
+    "description": "Promotional surge in Houston (Paper)",
+    "injected_dimension": {
+      "State": "Texas",
+      "City": "Houston",
+      "Category": "Office Supplies",
+      "SubCategory": "Paper"
+    },
+    "period": "2014-04",
+    "original_sales": 70.58,
+    "injected_sales": 317.59,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-027",
+    "description": "Localized shift in Los Angeles (Furnishings)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "Los Angeles",
+      "Category": "Furniture",
+      "SubCategory": "Furnishings"
+    },
+    "period": "2017-09",
+    "original_sales": 596.8,
+    "injected_sales": 1790.4,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-028",
+    "description": "Supplier stockout in Los Angeles (Phones)",
+    "injected_dimension": {
+      "State": "California",
+      "City": "Los Angeles",
+      "Category": "Technology",
+      "SubCategory": "Phones"
+    },
+    "period": "2015-12",
+    "original_sales": 1210.18,
+    "injected_sales": 12.1,
+    "multiplier": 0.01,
+    "type": "severe_drop"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-029",
+    "description": "Promotional surge in Arlington (Binders)",
+    "injected_dimension": {
+      "State": "Texas",
+      "City": "Arlington",
+      "Category": "Office Supplies",
+      "SubCategory": "Binders"
+    },
+    "period": "2017-09",
+    "original_sales": 54.26,
+    "injected_sales": 244.18,
+    "multiplier": 4.5,
+    "type": "macro_spike"
+  },
+  {
+    "anomaly_id": "ANOM-BENCH-030",
+    "description": "Localized shift in New York City (Furnishings)",
+    "injected_dimension": {
+      "State": "New York",
+      "City": "New York City",
+      "Category": "Furniture",
+      "SubCategory": "Furnishings"
+    },
+    "period": "2016-09",
+    "original_sales": 295.74,
+    "injected_sales": 887.22,
+    "multiplier": 3.0,
+    "type": "masked_shift"
+  }
+]
