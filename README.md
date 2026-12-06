@@ -16,6 +16,9 @@ detect_and_isolate.py     Run dual-path detection -> data/isolated_anomalies.jso
 evaluate_benchmark.py     Print accuracy metrics
 run_llm_evaluation.py     Generate explanations (Gemini if GEMINI_API_KEY is set)
 app.py                    Streamlit dashboard
+debug_two.py              Development helper: debugging individual scenarios
+inject_anomalies.py       Development helper: standalone anomaly injection
+inspect_missed.py         Development helper: inspect scenarios the detector missed
 data/                     Input and benchmark data
 ```
 
@@ -33,6 +36,8 @@ python evaluate_benchmark.py
 python run_llm_evaluation.py     # optional
 streamlit run app.py
 ```
+
+The three helper scripts (`debug_two.py`, `inject_anomalies.py`, `inspect_missed.py`) are not needed to run the pipeline. Use them only for debugging and analysis after `build_warehouse.py` has run.
 
 Note: `benchmark_generator.py` and `detect_and_isolate.py` read and write `data/retail_dw.duckdb`, which is created by `build_warehouse.py`. Run the scripts from the project root.
 
